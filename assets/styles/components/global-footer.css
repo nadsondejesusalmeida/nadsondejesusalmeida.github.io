@@ -1,0 +1,14 @@
+#global-footer {
+	padding: 10px;
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: var(--primary-background-color);
+	color: var(--primary-text-color);
+	transition: var(--color-transition);
+}
+
+#global-footer p {
+	text-align: center;
+}

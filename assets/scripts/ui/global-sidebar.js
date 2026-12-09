@@ -2,7 +2,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 	try {
 		const respost = await fetch('/partials/global-sidebar.html');
 
-		if (!respost.ok) throw new Error('Não foi possível carregar o menu.');
+		if (!respost.ok) throw new Error('Não foi possível carregar a barra lateral global.');
 
 		const htmlMenu = await respost.text();
 		const htmlContainer = document.createElement('div');
