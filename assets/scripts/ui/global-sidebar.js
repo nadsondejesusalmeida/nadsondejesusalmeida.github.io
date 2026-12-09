@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 		const htmlMenu = await respost.text();
 		const htmlContainer = document.createElement('div');
 		htmlContainer.innerHTML = htmlMenu;
-		document.body.appendChild(htmlContainer);
+		document.body.insertAdjacentHTML('afterbegin', htmlContainer.innerHTML);
 
 		const globalSidebarOpenButton = document.getElementById('global-sidebar-open-button');
 		const globalSidebarCloseButton = document.getElementById('global-sidebar-close-button');
