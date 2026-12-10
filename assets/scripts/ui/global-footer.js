@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 		const htmlGlobalFooter = await respost.text();
 		const htmlContainer = document.createElement('div');
 		htmlContainer.innerHTML = htmlGlobalFooter;
-		document.body.insertAdjacentHTML('afterend', htmlContainer.innerHTML);
+		document.body.insertAdjacentHTML('beforeend', htmlContainer.innerHTML);
 	} catch (error) {
 		console.error('Erro ao carregar o rodapé global.');
 	}

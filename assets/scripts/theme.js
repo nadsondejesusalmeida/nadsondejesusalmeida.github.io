@@ -1,14 +1,13 @@
 const STORAGE_KEY = 'themeSystem';
 const DEFAULT_THEME = 'light';
-const URL_ICON = 'https://nadsondejesusalmeida.github.io/assets/icons';
 const LIGHT_ICON = `
     <svg class="icon filled sunny">
-        <use href="${URL_ICON}/sprite.svg#sunny-icon-filled" />
+        <use href="/assets/icons/sprite.svg#sunny-icon-filled" />
     </svg>
 `;
 const DARK_ICON = `
     <svg class="icon filled bedtime">
-        <use href="${URL_ICON}/sprite.svg#bedtime-icon-filled" />
+        <use href="/assets/icons/sprite.svg#bedtime-icon-filled" />
     </svg>
 `;
 
