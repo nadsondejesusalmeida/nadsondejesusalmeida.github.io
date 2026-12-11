@@ -77,7 +77,6 @@
 #global-sidebar-open-button.default,
 #global-sidebar-close-button {
 	padding: 5px;
-	font-size: 1.5em;
 	display: flex;
 	justify-content: center;
 	align-items: center;
@@ -85,4 +84,10 @@
 	background-color: transparent;
 	border: none;
 	cursor: pointer;
+}
+
+#global-sidebar-open-button.default .icon,
+#global-sidebar-close-button .icon {
+	width: 20px;
+	height: 20px;
 }
