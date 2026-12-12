@@ -110,7 +110,7 @@ async function getRepoEntries() {
 		}));
 }
 
-const repoEntries = getRepoEntries();
+const repoEntries = (await getRepoEntries()) ?? [];
 const pageEntries = searchPages(REPO_ROOT);
 const allEntries = [...pageEntries, ...repoEntries];
 
