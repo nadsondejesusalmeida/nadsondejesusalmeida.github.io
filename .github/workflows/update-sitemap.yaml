@@ -1,0 +1,49 @@
+name: Atualizar Sitemap
+
+on:
+  repository_dispatch:
+    types: [update-sitemap]
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'sitemap.xml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-sitemap
+  cancel-in-progress: false
+
+jobs:
+  generate-sitemap:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar código do repositório
+        uses: actions/checkout@v5
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: Gerar sitemap.xml
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node assets/scripts/generate-sitemap.mjs
+
+      - name: Commit e push sitemap.xml atualizado
+        run: |
+          if git diff --quiet -- sitemap.xml && [ -z "$(git ls-files --others --exclude-standard sitemap.xml)" ]; then
+            echo "Nenhuma alteração no sitemap.xml."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sitemap.xml
+          git commit -m "chore: atualizar sitemap.xml"
+          git push
