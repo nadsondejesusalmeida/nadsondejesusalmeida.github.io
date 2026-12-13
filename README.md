@@ -1,6 +1,6 @@
 # [Nadson de Jesus Almeida](https://nadsondejesusalmeida.github.io)
 
-Este repositório contém o meu **site pessoal**. Criado e desenvolvido para mostrar minhas informações profissonais.
+Este repositório contém o meu **site pessoal**. Criado e desenvolvido para mostrar minhas informações profissionais.
 
 ## ℹ️ Informações
 <div>
