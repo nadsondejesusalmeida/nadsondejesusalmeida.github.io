@@ -1,39 +1,51 @@
-# [Nadson de Jesus Almeida](https://nadsondejesusalmeida.github.io)
+# Portfólio de Nadson
+O portfólio pessoal de Nadson de Jesus Almeida, **programador front-end**.
 
-Este repositório contém o meu **site pessoal**. Criado e desenvolvido para mostrar minhas informações profissionais.
+![Tamanho do repositório](https://img.shields.io/github/repo-size/nadsondejesusalmeida/nadsondejesusalmeida.github.io?color=181717&logo=github&style=for-the-badge&logoColor=181717)
 
-## ℹ️ Informações
-<div>
-	<img src="https://img.shields.io/github/repo-size/nadsondejesusalmeida/nadsondejesusalmeida.github.io?color=181717&logo=github&style=for-the-badge&logoColor=181717" alt="Tamanho do repositório no GitHub" height="22px">
-	<img src="https://img.shields.io/github/forks/nadsondejesusalmeida/nadsondejesusalmeida.github.io?color=181717&logo=github&style=for-the-badge&logoColor=181717" alt="Quantidade de bifurcações do repositório no GitHub" height="22px" />
-	<img src="https://img.shields.io/github/stars/nadsondejesusalmeida/nadsondejesusalmeida.github.io?color=181717&logo=github&style=for-the-badge&logoColor=181717" alt="Quantidade de esttrelas do repositório no GitHub" height="22px" />
-	<img src="https://img.shields.io/github/last-commit/nadsondejesusalmeida/nadsondejesusalmeida.github.io?color=181717&logo=git&style=for-the-badge" alt="Último commit" height="22px" />
-</div>
+![Quantidade de forks](https://img.shields.io/github/forks/nadsondejesusalmeida/nadsondejesusalmeida.github.io?color=181717&logo=github&style=for-the-badge&logoColor=181717")
 
-## Linguagens &amp; Frameworks
-<div style="display: flex;">
-	<img src="assets/icons/png/html.png" width="50" />
-	<img src="assets/icons/png/css.png" width="50" />
-	<img src="assets/icons/png/js.png" width="50" />
-	<img src="assets/icons/png/node-js.png" width="50" />
-</div>
+![Quantidade de estrelas](https://img.shields.io/github/stars/nadsondejesusalmeida/nadsondejesusalmeida.github.io?color=181717&logo=github&style=for-the-badge&logoColor=181717)
 
-## Ferramentas que eu utilizo diariamente
-<div style="display: flex;">
-	<img src="assets/icons/png/android.png" width="50" />
-	<img src="assets/icons/png/acode.png" width="50" />
-	<img src="assets/icons/png/firefox.png" width="50" />
-	<img src="assets/icons/png/git.png" width="50" />
-</div>
+![Último commit](https://img.shields.io/github/last-commit/nadsondejesusalmeida/nadsondejesusalmeida.github.io?color=181717&logo=git&style=for-the-badge)
 
-## Outros repositórios
-- [Projeto Android](https://github.com/nadsondejesusalmeida/projeto-android)
-- [Projeto Cordel](https://github.com/nadsondejesusalmeida/projeto-cordel)
-- [Projeto Login](https://github.com/nadsondejesusalmeida/projeto-login)
-- [Projeto RGBA](https://github.com/nadsondejesusalmeida/projeto-rgba)
-- [Projeto Calendário](https://github.com/nadsondejesusalmeida/projeto-calendario)
-- [Projeto Audiobook](https://github.com/nadsondejesusalmeida/projeto-audiobook)
-- [Projeto Apple Watch](https://github.com/nadsondejesusalmeida/projeto-apple-watch)
-- [Projeto Cardápio Digital](https://github.com/nadsondejesusalmeida/projeto-cardapio-digital)
-- [Lista de Tarefas](https://github.com/nadsondejesusalmeida/lista-de-tarefas)
-- [Calculadora de Idade](https://nadsondejesusalmeida.github.io/calculadora-de-idade)
+![Banner do projeto](assets/images/png/nadsondejesusalmeida-banner.png)
+
+## Sobre o Projeto
+
+O projeto consiste em mostrar as habilidades, ferramentas e projetos para os usuários. Nele, é possível ler as explicações de cada projeto, o estilo visual utilizado e um pouco do padrão utilizado pelo autor.
+
+### Demonstração
+![Demonstração do projeto](assets/images/gif/main-page-demonstration.gif)
+
+## Tecnologias Utilizadas
+
+* HTML
+* CSS
+* JavaScript
+
+## Estrutura do Projeto
+<pre>
+nadsondejesusalmeida.github.io/
+|
+|- assets/                    - Fonte dos recursos estáticos
+|	|- data/                   - Dados em arquivos JSON
+|	|- icons/                  - Ícones do projeto
+|	|- images/                 - Imagens em múltiplos formatos
+|	|- scripts/                - Arquivos JavaScript
+|	|- styles/                 - Arquivos CSS
+|
+|- partials/                  - Componentes reutilizáveis em HTML
+</pre>
+
+## Funcionalidades
+
+- [x] Tema claro e escuro
+- [x] Menu lateral global
+
+## Licença
+
+Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+
+---
+Feito por [Nadson de Jesus Almeida](https://github.com/nadsondejesusalmeida)
