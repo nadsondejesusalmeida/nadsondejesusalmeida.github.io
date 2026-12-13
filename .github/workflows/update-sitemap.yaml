@@ -1,4 +1,4 @@
-name: Atualizar Sitemap
+name: Atualizar sitemap
 
 on:
   repository_dispatch:
@@ -33,7 +33,7 @@ jobs:
       - name: Gerar sitemap.xml
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node assets/scripts/generate-sitemap.mjs
+        run: node assets/scripts/generators/generate-sitemap.mjs
 
       - name: Commit e push sitemap.xml atualizado
         run: |
