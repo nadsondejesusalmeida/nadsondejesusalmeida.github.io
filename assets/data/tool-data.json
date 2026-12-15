@@ -1,22 +1,22 @@
 [
 	{
 		"title": "Android",
-		"icon": "/assets/icons/svg/android.svg",
+		"icon": "/assets/icons/svg/android.svg#android-icon",
 		"color": "#3DDB84"
 	},
 	{
 		"title": "Acode",
-		"icon": "/assets/icons/svg/acode.svg",
+		"icon": "/assets/icons/svg/acode.svg#acode-icon",
 		"color": "#3399FE"
 	},
 	{
 		"title": "Firefox",
-		"icon": "/assets/icons/svg/firefox.svg",
+		"icon": "/assets/icons/svg/firefox.svg#firefox-icon",
 		"color": "#C139EC"
 	},
 	{
 		"title": "Git",
-		"icon": "/assets/icons/svg/git.svg",
+		"icon": "/assets/icons/svg/git.svg#git-icon",
 		"color": "#ED513A"
 	}
 ]

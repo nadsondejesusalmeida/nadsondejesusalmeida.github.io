@@ -1,15 +1,9 @@
+![Banner do projeto](assets/images/png/nadsondejesusalmeida-banner.png)
+
 # Portfólio de Nadson
 O portfólio pessoal de Nadson de Jesus Almeida, **programador front-end**.
 
-![Tamanho do repositório](https://img.shields.io/github/repo-size/nadsondejesusalmeida/nadsondejesusalmeida.github.io?color=181717&logo=github&style=for-the-badge&logoColor=181717)
-
-![Quantidade de forks](https://img.shields.io/github/forks/nadsondejesusalmeida/nadsondejesusalmeida.github.io?color=181717&logo=github&style=for-the-badge&logoColor=181717")
-
-![Quantidade de estrelas](https://img.shields.io/github/stars/nadsondejesusalmeida/nadsondejesusalmeida.github.io?color=181717&logo=github&style=for-the-badge&logoColor=181717)
-
-![Último commit](https://img.shields.io/github/last-commit/nadsondejesusalmeida/nadsondejesusalmeida.github.io?color=181717&logo=git&style=for-the-badge)
-
-![Banner do projeto](assets/images/png/nadsondejesusalmeida-banner.png)
+![Tamanho do repositório](https://img.shields.io/github/repo-size/nadsondejesusalmeida/nadsondejesusalmeida.github.io?color=181717&logo=github&style=for-the-badge&logoColor=181717) ![Quantidade de forks](https://img.shields.io/github/forks/nadsondejesusalmeida/nadsondejesusalmeida.github.io?color=181717&logo=github&style=for-the-badge&logoColor=181717) ![Quantidade de estrelas](https://img.shields.io/github/stars/nadsondejesusalmeida/nadsondejesusalmeida.github.io?color=181717&logo=github&style=for-the-badge&logoColor=181717) ![Último commit](https://img.shields.io/github/last-commit/nadsondejesusalmeida/nadsondejesusalmeida.github.io?color=181717&logo=git&style=for-the-badge)
 
 ## Sobre o Projeto
 
@@ -45,7 +39,7 @@ nadsondejesusalmeida.github.io/
 
 ## Licença
 
-Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+Este projeto está sob a Licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
 
 ---
 Feito por [Nadson de Jesus Almeida](https://github.com/nadsondejesusalmeida)

@@ -1,18 +1,18 @@
 [
 	{
 		"title": "HTML",
-		"icon": "/assets/icons/svg/html.svg",
+		"icon": "/assets/icons/svg/html.svg#html-icon",
 		"color": "#E44D26"
 	},
 	{
 		"title": "CSS",
-		"icon": "/assets/icons/svg/css.svg",
+		"icon": "/assets/icons/svg/css.svg#css-icon",
 		"color": "#264DE4"
 
 	},
 	{
 		"title": "JavaScript",
-		"icon": "/assets/icons/svg/javascript.svg",
+		"icon": "/assets/icons/svg/javascript.svg#javascript-icon",
 		"color": "#F7DF1E"
 	}
 ]
