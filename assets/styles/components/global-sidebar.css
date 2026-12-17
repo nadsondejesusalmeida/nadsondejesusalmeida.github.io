@@ -50,7 +50,15 @@
 	flex-direction: column;
 	justify-content: center;
 	align-items: flex-start;
-	gap: 5px;
+	gap: 3px;
+}
+
+#global-sidebar-header .informations .name {
+	font-weight: bold;
+}
+
+#global-sidebar-header .informations .profession {
+	font-size: 0.8em;
 }
 
 #global-sidebar .list-of-projects {
@@ -62,6 +70,12 @@
 
 #global-sidebar .projects {
 	width: 100%;
+	transition: var(--color-transition), text-indent 0.3s ease-in-out;
+}
+
+#global-sidebar .projects:hover {
+	background-color: var(--primary-hover-color);
+	text-indent: 20px;
 }
 
 #global-sidebar .projects a {
@@ -74,9 +88,23 @@
 	color: var(--primary-text-color);
 }
 
-#global-sidebar-open-button.default,
+#global-sidebar-open-button.default {
+	width: 40px;
+	height: 100%;
+	font-size: 1.5em;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: transparent;
+	color: inherit;
+	border: none;
+	cursor: pointer;
+	user-select: none;
+}
+
 #global-sidebar-close-button {
 	padding: 5px;
+	font-size: 1.5em;
 	display: flex;
 	justify-content: center;
 	align-items: center;
@@ -84,10 +112,4 @@
 	background-color: transparent;
 	border: none;
 	cursor: pointer;
-}
-
-#global-sidebar-open-button.default .icon,
-#global-sidebar-close-button .icon {
-	width: 20px;
-	height: 20px;
 }
