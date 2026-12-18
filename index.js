@@ -1,7 +1,8 @@
 import {
 	renderProjectCards,
 	renderSkillCards,
-	renderToolCards
+	renderToolCards,
+	loadPartial
 } from '/assets/scripts/index.js';
 
 const navLinks = document.querySelectorAll('#navigation-bar ul li a.link');
@@ -29,3 +30,5 @@ navLinks.forEach(link => {
 renderSkillCards();
 renderToolCards();
 renderProjectCards();
+
+loadPartial('/partials/global-footer.html');

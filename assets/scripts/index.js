@@ -14,3 +14,5 @@ export * from './utils/colors/toRgbaString.js';
 export * from './utils/colors/rangeColorSettings.js';
 
 export * from './utils/date/getDetailedDuration.js';
+
+export * from './utils/loadPartial.js';

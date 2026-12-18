@@ -1,3 +1,4 @@
+/* Configurações básicas */
 @charset 'UTF-8';
 
 * {
@@ -13,7 +14,7 @@ html {
 
 body {
 	width: 100vw;
-	min-height: 100dvh;
+	height: 100dvh;
 	line-height: 1.5;
 	background-color: var(--secondary-background-color);
 	color: var(--primary-text-color);
@@ -62,6 +63,7 @@ input[type="range"] {
 	border-radius: 15px;
 }
 
+/* Ícones */
 .icon {
 	width: 1em;
 	height: 1em;
@@ -90,6 +92,7 @@ input[type="range"] {
 	color: var(--primary-background-color);
 	border: none;
 	border-radius: 50%;
+	cursor: pointer;
 }
 
 #theme-color-button.default .icon {
@@ -111,6 +114,7 @@ input[type="range"] {
 	gap: 10px;
 	color: var(--primary-text-color);
 	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+	user-select: none;
 	border-radius: 8px;
 	z-index: 9999;
 }
@@ -122,6 +126,7 @@ input[type="range"] {
 	color: var(--primary-text-color);
 	border: none;
 	border-radius: 24px;
+	user-select: none;
 }
 
 /* Mensagem temporária */
@@ -143,6 +148,7 @@ input[type="range"] {
 	color: var(--primary-text-color);
 	border-radius: 8px;
 	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+	user-select: none;
 	transition: background-color 0.3s ease, color 0.3s ease;
 	animation: slide-up 0.3s ease-out, fade-out 0.3s ease-in 2.7s forwards;
 }
