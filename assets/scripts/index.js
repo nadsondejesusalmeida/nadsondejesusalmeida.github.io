@@ -7,6 +7,7 @@ export * from './ui/renderToolCards.js';
 export * from './ui/showToast.js';
 export * from './ui/showUpdateBanner.js';
 export * from './ui/initGlobalSidebar.js';
+export * from './ui/initGlobalFooter.js';
 
 // Exportaçáo de Utilidades
 export * from './utils/colors/getRangeGradient.js';
@@ -14,7 +15,9 @@ export * from './utils/colors/rgbaSettings.js';
 export * from './utils/colors/toRgbaString.js';
 export * from './utils/colors/rangeColorSettings.js';
 
+// Exportação de Dados
 export * from './utils/date/getDetailedDuration.js';
 
+// Outros
 export * from './utils/createSvgIcon.js';
 export * from './utils/loadPartial.js';
