@@ -20,7 +20,7 @@ export const loadPartial = async (path, options = {}) => {
 			throw new Error(`[loadPartial] Erro ao carregar "${path}": ${respost.status} `);
 		}
 
-		const HTML = await respost.text();
+		const html = await respost.text();
 
 		const targetElement =
 			typeof container === 'string'
@@ -32,7 +32,7 @@ export const loadPartial = async (path, options = {}) => {
 			return;
 		}
 
-		targetElement.insertAdjacentHTML(position, HTML);
+		targetElement.insertAdjacentHTML(position, html);
 
 		console.log(`[loadPartial] Um elemento parcial foi carregado!`);
 

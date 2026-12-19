@@ -1,3 +1,5 @@
+import { applyTheme } from './ui/applyTheme.js';
+
 const STORAGE_KEY = 'themeSystem';
 const DEFAULT_THEME = 'light';
 const LIGHT_ICON = `
@@ -19,17 +21,6 @@ const getSystemTheme = () => {
 };
 
 const getStoredTheme = () => localStorage.getItem(STORAGE_KEY);
-
-// Gerencia o estado do tema
-const applyTheme = (theme, buttonElement, lightIcon, darkIcon) => {
-	document.documentElement.setAttribute('data-theme', theme);
-
-	// Só mexe no botão se ele realmente foi passado para a função
-	if (buttonElement) {
-		buttonElement.innerHTML =
-			theme === DEFAULT_THEME ? lightIcon : darkIcon;
-	}
-};
 
 const themeButton = document.getElementById('theme-color-button');
 

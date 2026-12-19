@@ -6,6 +6,7 @@ export * from './ui/renderSkillCards.js';
 export * from './ui/renderToolCards.js';
 export * from './ui/showToast.js';
 export * from './ui/showUpdateBanner.js';
+export * from './ui/initGlobalSidebar.js';
 
 // Exportaçáo de Utilidades
 export * from './utils/colors/getRangeGradient.js';
@@ -15,4 +16,5 @@ export * from './utils/colors/rangeColorSettings.js';
 
 export * from './utils/date/getDetailedDuration.js';
 
+export * from './utils/createSvgIcon.js';
 export * from './utils/loadPartial.js';
