@@ -102,7 +102,6 @@
 	color: var(--primary-background-color);
 	border: none;
 	border-radius: 50%;
-	cursor: pointer;
 	user-select: none;
 }
 
@@ -115,5 +114,4 @@
 	color: var(--primary-text-color);
 	background-color: transparent;
 	border: none;
-	cursor: pointer;
 }

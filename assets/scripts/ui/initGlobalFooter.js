@@ -8,6 +8,10 @@ const setupGlobalFooter = () => {
 	currentYear.textContent = year;
 }
 
+/**
+ * Inicializa o rodapé global.
+ */
+
 export const initGlobalFooter = async (container = document.body) => {
 	await loadPartial('/partials/global-footer.html', {
 		container,

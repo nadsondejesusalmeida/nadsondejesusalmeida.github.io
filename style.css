@@ -92,7 +92,6 @@ input[type="range"] {
 	color: var(--primary-background-color);
 	border: none;
 	border-radius: 50%;
-	cursor: pointer;
 }
 
 #theme-color-button.default .icon {
