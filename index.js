@@ -2,7 +2,7 @@ import {
 	renderProjectCards,
 	renderSkillCards,
 	renderToolCards,
-	initTheme,
+	setupTheme,
 	initGlobalFooter
 } from '/assets/scripts/index.js';
 
@@ -32,5 +32,5 @@ renderSkillCards();
 renderToolCards();
 renderProjectCards();
 
-initTheme();
+setupTheme();
 initGlobalFooter();

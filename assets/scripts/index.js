@@ -1,5 +1,5 @@
 // Expprtação de Recursos Essenciais
-export * from './core/theme.js';
+export * from './core/setupTheme.js';
 
 // Exportação da Interface do Usuário (UI)
 export * from './ui/applyTheme.js';
