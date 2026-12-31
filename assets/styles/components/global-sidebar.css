@@ -6,7 +6,7 @@
 	top: 0;
 	left: 0;
 	z-index: 999;
-	background-color: rgba(0, 0, 0, 0.1);
+	background-color: rgba(0, 0, 0, 0.3);
 }
 
 #global-sidebar-overlay:has(+ #global-sidebar.open) {
@@ -22,6 +22,9 @@
 	z-index: 1000;
 	background-color: var(--primary-background-color);
 	color: var(--primary-text-color);
+	border-top-right-radius: 20px;
+	border-bottom-right-radius: 20px;
+	overflow: hidden;
 	transition: left 0.3s ease-in;
 }
 
@@ -30,6 +33,7 @@
 }
 
 #global-sidebar-header {
+	margin-bottom: 10px;
 	padding: 0;
 	width: 100%;
 	display: flex;
@@ -62,6 +66,7 @@
 }
 
 #global-sidebar .list-of-projects {
+	padding: 0 15px;
 	width: 100%;
 	display: flex;
 	flex-direction: column;
@@ -70,16 +75,32 @@
 
 #global-sidebar .projects {
 	width: 100%;
+	font-size: 0.9em;
+	position: relative;
+	border: 1px solid transparent;
+	border-radius: 7px;
 	transition: var(--color-transition), text-indent 0.3s ease-in-out;
 }
 
 #global-sidebar .projects:hover {
+	font-weight: bold;
 	background-color: var(--primary-hover-color);
-	text-indent: 20px;
+	border-color: var(--primary-text-color);
+}
+
+#global-sidebar .projects:hover::before {
+	content: '';
+	width: 4px;
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: -7px;
+	background-color: var(--secondary-accent-color);
+	border-radius: 4px;
 }
 
 #global-sidebar .projects a {
-	padding: 10px 10px 10px 15px;
+	padding: 5px;
 	display: block;
 }
 

@@ -1,5 +1,7 @@
 import { createSvgIcon, loadPartial } from '/assets/scripts/index.js';
 
+const SIDEBAR_ID = 'global-sidebar';
+
 const getGlobalSidebarOpenButton = () => {
 	const OPEN_BUTTON_ID = 'global-sidebar-open-button';
 	let button = document.getElementById(OPEN_BUTTON_ID);
@@ -9,10 +11,13 @@ const getGlobalSidebarOpenButton = () => {
 		button.type = 'button';
 		button.id = OPEN_BUTTON_ID;
 		button.classList.add('default');
-		button.setAttribute('arial-label', 'Abrir menu lateral global');
 		document.body.appendChild(button);
 	}
 
+	button.setAttribute('aria-expanded', 'false');
+	button.setAttribute('aria-controls', SIDEBAR_ID);
+	button.setAttribute('arial-label', 'Abrir menu lateral global');
+	
 	return button;
 }
 
@@ -21,13 +26,24 @@ const setupGlobalSidebar = () => {
 	
 	const openButton = getGlobalSidebarOpenButton();
 	const closeButton = document.getElementById('global-sidebar-close-button');
-	const sidebar = document.getElementById('global-sidebar');
+	const sidebar = document.getElementById(SIDEBAR_ID);
 	const overlay = document.getElementById('global-sidebar-overlay');
 
 	if (!sidebar) return;
 
-	const openSidebar = () => sidebar.classList.add('open');
-	const closeSidebar = () => sidebar.classList.remove('open');
+	const openSidebar = () => {
+		document.body.style.overflow = 'hidden';
+		openButton.setAttribute('aria-expanded', 'true');
+		sidebar.classList.add('open');
+		sidebar.removeAttribute('inert');
+	};
+	
+	const closeSidebar = () => {
+		document.body.style.overflow = 'auto';
+		openButton.setAttribute('aria-expanded', 'false');
+		sidebar.classList.remove('open');
+		sidebar.setAttribute('inert', '');
+	};
 
 	if (openButton) {
 		if (openButton.textContent.trim().length === 0) {
