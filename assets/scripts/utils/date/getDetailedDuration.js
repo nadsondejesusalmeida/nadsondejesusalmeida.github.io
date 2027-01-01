@@ -11,7 +11,7 @@ export const getDetailedDuration = (startData, endData = new Date()) => {
 	let end = new Date(endData);
 
 	if (isNaN(start) || isNaN(end)) {
-		throw new Error('Formatação de data inválido');
+		throw new Error('Formatação de data inválido!');
 	}
 
 	// Garante ordem cronológica para cálculo positivo

@@ -11,10 +11,10 @@ const fetchSkillsData = async () => {
 	return data;
 }
 
-export const renderSkillCards = async () => {
+export const renderSkillCards = async (selector) => {
 	try {
 		const listOfSkills = await fetchSkillsData();
-		const skillContainer = document.querySelector('#skill-container');
+		const skillContainer = document.querySelector(selector);
 		
 		listOfSkills.forEach(({ title, icon, color }) => {
 			const skillElement = document.createElement('div');

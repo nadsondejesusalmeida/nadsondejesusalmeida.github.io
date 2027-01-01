@@ -28,9 +28,10 @@ navLinks.forEach(link => {
 	});
 });
 
-renderSkillCards();
-renderToolCards();
-renderProjectCards();
+renderSkillCards('#skill-container');
+renderToolCards('#tool-container');
+renderProjectCards('#project-container');
 
 setupTheme();
+
 initGlobalFooter();

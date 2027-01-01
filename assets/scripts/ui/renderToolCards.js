@@ -11,10 +11,10 @@ const fetchToolData = async () => {
 	return data;
 }
 
-export const renderToolCards = async () => {
+export const renderToolCards = async (selector) => {
 	try {
 		const listOfTools = await fetchToolData();
-		const toolContainer = document.querySelector('#tool-container');
+		const toolContainer = document.querySelector(selector);
 		
 		listOfTools.forEach(({
 			title,

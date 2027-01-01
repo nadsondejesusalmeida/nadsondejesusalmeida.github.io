@@ -11,10 +11,10 @@ const fetchProjectData = async () => {
 	return data;
 }
 
-export const renderProjectCards = async () => {
+export const renderProjectCards = async (selector) => {
 	try {
 		const listOfProjects = await fetchProjectData();
-		const projectContainer = document.querySelector('#project-container');
+		const projectContainer = document.querySelector(selector);
 		
 		listOfProjects.forEach(({
 			title,
