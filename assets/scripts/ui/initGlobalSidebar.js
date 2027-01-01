@@ -29,6 +29,57 @@ const setupGlobalSidebar = () => {
 	const sidebar = document.getElementById(SIDEBAR_ID);
 	const overlay = document.getElementById('global-sidebar-overlay');
 
+	const listOfProjects = [
+		{
+			name: 'Projeto Android',
+			path: 'projeto-android'
+		},
+		{
+			name: 'Projeto Cordel',
+			path: 'projeto-cordel',
+		},
+		{
+			name: 'Projeto Login',
+			path: 'projeto-login'
+		},
+		{
+			name: 'Projeto RGBA',
+			path: 'projeto-rgba'
+		},
+		{
+			name: 'Projeto Calendário',
+			path: 'projeto-calendario'
+		},
+		{
+			name: 'Projeto Audiobook',
+			path: 'projeto-audiobook'
+		},
+		{
+			name: 'Projeto Apple Watch',
+			path: 'projeto-apple-watch'
+		},
+		{
+			name: 'Projeto Cardápio Digital',
+			path: 'projeto-cardapio-digital'
+		},
+		{
+			name: 'Lista de Tarefas',
+			path: 'lista-de-tarefas'
+		},
+		{
+			name: 'Lista de Contatos',
+			path: 'lista-de-contatos'
+		},
+		{
+			name: 'Calculadora de Idade',
+			path: 'calculadora-de-idade'
+		},
+		{
+			name: 'Cronômetro',
+			path: 'cronometro'
+		}
+	]
+
 	if (!sidebar) return;
 
 	const openSidebar = () => {
@@ -54,6 +105,20 @@ const setupGlobalSidebar = () => {
 
 	closeButton?.addEventListener('click', closeSidebar);
 	overlay?.addEventListener('click', closeSidebar);
+
+	listOfProjects.forEach(({ name, path }) => {
+		if (location.pathname.includes(path)) {
+			path = '#';
+		} else {
+			path = `/${path}`;
+		}
+		
+		const html = `
+		<li class="projects">
+			<a href="${path}">${name}</a>
+		</li>`;
+		document.querySelector('.list-of-projects').innerHTML += html;
+	});
 }
 
 export const initGlobalSidebar = async () => {
